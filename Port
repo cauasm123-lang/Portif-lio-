@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meu Portfólio</title>
+
+    <style>
+        body, h1, h2, h3, p {
+            margin: 0;
+            padding: 0;
+            font-family: 'Arial', sans-serif;
+        }
+
+        body {
+            background-color: #f4f4f4;
+            color: #333;
+            line-height: 1.6;
+        }
+
+     {
+            width: 80%;
+            margin: auto;
+            overflow: hidden;
+            padding: 20px 0;
+        }
+ {
+            background: #333;
+            color: #fff;
+            padding: 40px 0;
+            text-align: center;
+        }
+
+        .header h1 {
+            font-size: 3em;
+            margin-bottom: 10px;
+        }
+{
+            padding: 40px 0;
+            border-bottom: 1px solid #ddd;
+        }
+
+        .section h2 {
+            text-align: center;
+            margin-bottom: 30px;
+            font-size: 2.5em;
+        }
+
+        .section-grey {
+            background: #e9e9e9;
+        }
+
+        .projetos-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 20px;
+        }
+
+        .projeto-item {
+            background: #fff;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+            text-align: center;
+        }
+
+        .projeto-item h3 {
+            margin-bottom: 15px;
+        }
+        .btn {
+            display: inline-block;
+            background: #333;
+            color: #fff;
+            padding: 10px 20px;
+            text-decoration: none;
+            border-radius: 5px;
+            margin-top: 15px;
+            transition: background-color 0.3s;
+        }
+
+        .btn:hover {
+            background: #555;
+        }
+        .footer {
+            background: #333;
+            color: #fff;
+            text-align: center;
+            padding: 30px 0;
+        }
+
+        .footer a {
+            color: #fff;
+            text-decoration: none;
+        }
+
+        .footer a:hover {
+            text-decoration: underline;
+        }
+    </style>
+    </head>
+<body>
+
+    <header class="header">
+        <div class="container">
+            <h1>Cauã Santos Mendes de Sousa</h1>
+            <p>Estudante T.i</p>
+        </div>
+    </header>
+
+    <section id="sobre" class="section">
+        <div class="container">
+            <h2>Sobre Mim</h2>
+            <p>
+        Primeramente, me chamo Cauã Santos e possuo 18 anos. Sou um estudante do 2 ano do ensino medio com curso tecnico em informatica (CENEP) e, alem disso faço um curso de t.i(IMD/UFRN)
+            </p>
+        </div>
+    </section>
+
+   <section id="projetos" class="section section-grey">
+    <div class="container">
+        <h2>Meus Projetos</h2>
+        <div class="projetos-grid">
+            <div class="projeto-item">
+                <h3>Prática 1</h3>
+                <p>Trata-se de um trabalho a qual intuito é colorir as bordas de uma div</p>
+                <a href="https://github.com/cauasm123-lang/div-colorida-bordas/blob/main/indexhtml" class="btn">Ver Mais</a>
+            </div>
+            <div class="projeto-item">
+                <h3>Prática 2</h3>
+                <p>trata-se de um experimento de diferentes textos com cores e fonted diferentes</p>
+                <a href="https://github.com/cauasm123-lang/css-test/blob/main/css" class="btn">Ver Mais</a>
+            </div>
+            <div class="projeto-item">
+                <h3>Prática 3</h3>
+                <p>trata-se de um site com informações e orientações sobre acessibilidade</p>
+                <a href="https://github.com/cauasm123-lang/assecibilidade/blob/main/a" class="btn">Ver Mais</a>
+            </div>
+            <div class="projeto-item">
+                <h3>Prática 4</h3>
+                <p>none</p>
+                <a href="#" class="btn">.</a>
+            </div>
+            <div class="projeto-item">
+                <h3>Prática 5</h3>
+                <p>Trata-se de um site com topicos sobre direitos trabalhistas e tudo que você deve saber sobre o assunto.</p>
+                <a href="https://github.com/cauasm123-lang/direitos-trabalhistas.git" class="btn">Ver Mais</a>
+            </div>
+        </div>
+    </div>
+</section>
+
+    <footer id="contato" class="footer">
+        <div class="container">
+            <h2>Contato</h2>
+            <p>Gostou do meu trabalho? Entre em contato!</p>
+            <p>Email: <a href="mailto:seuemail@example.com">cauasantosmz@gmail.com</a></p>
+            <p>
+                <a href="https://www.linkedin.com/in/cau%C3%A3-santos-86044b376?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app" target="_blank">LinkedIn</a> |
+                <a href="https://github.com/cauasm123-lang" target="_blank">GitHub</a>
+            </p>
+        </div>
+    </footer>
+
+</body>
+</html>
